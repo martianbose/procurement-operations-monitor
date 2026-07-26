@@ -1,0 +1,5 @@
+order_id,supplier,department,description,amount,status
+PO-4108,Nexa Supply,Technology,Barcode scanners and charging docks,18600,shipped
+PO-4107,PackWorks,Operations,Shipping cartons and protective fill,12400,approved
+PO-4106,Motion Parts,Maintenance,Conveyor drive belts,8200,pending-approval
+PO-4105,PureFacility,Facilities,Cleaning and safety supplies,6750,delivered
